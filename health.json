@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 00:16:38",
+  "timestamp": "2026-12-04 00:20:39",
   "local": [
     {
       "service": "testerstatus.service",
@@ -128,7 +128,7 @@
         "ip": "192.168.1.35",
         "status": "UNKNOWN"
       },
-      "png_connected": "UNKNOWN",
+      "png_connected": "OK",
       "png_sites": {
         "csv": "dual",
         "png": [],
