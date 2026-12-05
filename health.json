@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04 21:46:41",
+  "timestamp": "2026-12-04 21:50:39",
   "local": [
     {
       "service": "testerstatus.service",
@@ -149,7 +149,7 @@
         "result": "MATCH"
       },
       "bin_mapping": {
-        "status": "OK",
+        "status": "MISMATCH",
         "ts": "2026-12-04T12:10:18",
         "json_bins": {
           "AUTO1": "1, 5",
@@ -157,9 +157,9 @@
           "AUTO3": "3, 4, E"
         },
         "png_bins": {
-          "AUTO1": "1, 5",
-          "AUTO2": "2",
-          "AUTO3": "3, 4, E"
+          "AUTO1": "3",
+          "AUTO2": "",
+          "AUTO3": "2, 14"
         }
       }
     },
