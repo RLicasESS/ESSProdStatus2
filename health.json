@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09 16:08:06",
+  "timestamp": "2026-12-09 16:13:03",
   "local": [
     {
       "service": "testerstatus.service",
@@ -266,7 +266,7 @@
         "RESTARTED: ESS Lot Setting was missing \u2014 restart initiated"
       ],
       "drive": {
-        "status": "ok",
+        "status": "stale",
         "drive": "T",
         "remote": "\\\\172.18.155.223\\tester"
       },
