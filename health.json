@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09 17:15:09",
+  "timestamp": "2026-12-09 17:19:55",
   "local": [
     {
       "service": "testerstatus.service",
@@ -247,25 +247,20 @@
     {
       "name": "AP-2",
       "status": "ok",
-      "pythonw_count": 2,
-      "read_lot": 0,
-      "ess_lot_main": 0,
-      "ess_lot_worker": 2,
-      "warnings": [
-        "MISSING: Read Lot Number.py \u2014 reader may not be connected"
-      ],
-      "notices": [
-        "RESTARTED: Read Lot Number.py was missing \u2014 restart initiated",
-        "RESTARTED: ESS Lot Setting was missing \u2014 restart initiated"
-      ],
+      "pythonw_count": 3,
+      "read_lot": 1,
+      "ess_lot_main": 1,
+      "ess_lot_worker": 1,
+      "warnings": [],
+      "notices": [],
       "drive": {
         "status": "ok",
         "drive": "T",
         "remote": "\\\\172.18.155.223\\tester"
       },
       "splashtop": {
-        "status": "ok",
-        "pid": 12412
+        "status": "started",
+        "pid": 11704
       },
       "lotsetting": {
         "status": "ok",
