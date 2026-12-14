@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14 01:16:56",
+  "timestamp": "2026-12-14 01:21:54",
   "local": [
     {
       "service": "testerstatus.service",
@@ -267,7 +267,7 @@
       },
       "splashtop": {
         "status": "ok",
-        "pid": 17788
+        "pid": 22324
       },
       "lotsetting": {
         "status": "ok",
