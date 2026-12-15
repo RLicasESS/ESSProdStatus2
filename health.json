@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15 01:53:03",
+  "timestamp": "2026-12-15 01:57:05",
   "local": [
     {
       "service": "testerstatus.service",
@@ -171,10 +171,9 @@
       "png_sites": {
         "csv": "dual",
         "png": [
-          1,
-          2
+          1
         ],
-        "result": "MATCH"
+        "result": "MISMATCH"
       },
       "bin_mapping": {
         "status": "OK",
