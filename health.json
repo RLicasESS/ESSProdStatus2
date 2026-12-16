@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16 10:39:03",
+  "timestamp": "2026-12-16 10:41:57",
   "local": [
     {
       "service": "testerstatus.service",
@@ -101,7 +101,7 @@
       },
       "bin_mapping": {
         "status": "OK",
-        "ts": "2026-12-16T09:04:40",
+        "ts": "2026-12-16T10:39:32",
         "json_bins": {
           "AUTO1": "1",
           "AUTO2": "2, 3, 5",
@@ -178,7 +178,7 @@
       },
       "bin_mapping": {
         "status": "OK",
-        "ts": "2026-12-16T09:04:41",
+        "ts": "2026-12-16T10:39:32",
         "json_bins": {
           "AUTO1": "1, 5",
           "AUTO2": "2",
@@ -211,15 +211,26 @@
       },
       "png_connected": "OK",
       "png_sites": {
-        "csv": "unknown",
-        "png": [],
-        "result": "ERROR"
+        "csv": "dual",
+        "png": [
+          1,
+          2
+        ],
+        "result": "MATCH"
       },
       "bin_mapping": {
-        "status": "ERROR",
-        "ts": null,
-        "json_bins": null,
-        "png_bins": null
+        "status": "OK",
+        "ts": "2026-12-16T10:39:32",
+        "json_bins": {
+          "AUTO1": "1",
+          "AUTO2": "3, 4, 6, 8, 9, 10, 11, E",
+          "AUTO3": "7"
+        },
+        "png_bins": {
+          "AUTO1": "1",
+          "AUTO2": "3, 4, 6, 8, 9, 10, 11, E",
+          "AUTO3": "7"
+        }
       }
     }
   ],
