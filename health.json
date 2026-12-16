@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16 01:11:03",
+  "timestamp": "2026-12-16 01:16:03",
   "local": [
     {
       "service": "testerstatus.service",
@@ -218,7 +218,7 @@
         "png_bins": {
           "AUTO1": "1",
           "AUTO2": "3, 4, 6, 8, 9, 11, E",
-          "AUTO3": "7"
+          "AUTO3": ""
         }
       }
     }
