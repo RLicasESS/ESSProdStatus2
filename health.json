@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17 07:46:24",
+  "timestamp": "2026-12-17 07:50:13",
   "local": [
     {
       "service": "testerstatus.service",
@@ -191,14 +191,25 @@
       "png_connected": "OK",
       "png_sites": {
         "csv": "dual",
-        "png": [],
-        "result": "ERROR"
+        "png": [
+          1,
+          2
+        ],
+        "result": "MATCH"
       },
       "bin_mapping": {
-        "status": "ERROR",
-        "ts": null,
-        "json_bins": null,
-        "png_bins": null
+        "status": "MISMATCH",
+        "ts": "2026-12-16T16:43:40",
+        "json_bins": {
+          "AUTO1": "1",
+          "AUTO2": "3, 4, 6, 8, 9, 10, 11, E",
+          "AUTO3": "7"
+        },
+        "png_bins": {
+          "AUTO1": "1",
+          "AUTO2": "3, 4, 6, 8, 9, 10, 11, E",
+          "AUTO3": ""
+        }
       }
     }
   ],
@@ -240,17 +251,12 @@
     {
       "name": "S100_1",
       "status": "ok",
-      "pythonw_count": 0,
-      "read_lot": 0,
-      "ess_lot_main": 0,
-      "ess_lot_worker": 0,
-      "warnings": [
-        "MISSING: Read Lot Number.py \u2014 reader may not be connected"
-      ],
-      "notices": [
-        "RESTARTED: Read Lot Number.py was missing \u2014 restart initiated",
-        "RESTARTED: ESS Lot Setting was missing \u2014 restart initiated"
-      ],
+      "pythonw_count": 3,
+      "read_lot": 1,
+      "ess_lot_main": 1,
+      "ess_lot_worker": 1,
+      "warnings": [],
+      "notices": [],
       "drive": {
         "status": "ok",
         "drive": "T",
@@ -258,7 +264,7 @@
       },
       "splashtop": {
         "status": "ok",
-        "pid": 7776
+        "pid": 11472
       },
       "lotsetting": {
         "status": "ok",
