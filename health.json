@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17 01:40:38",
+  "timestamp": "2026-12-17 01:44:16",
   "local": [
     {
       "service": "testerstatus.service",
@@ -255,24 +255,24 @@
       "ess_lot_main": 0,
       "ess_lot_worker": 0,
       "warnings": [
-        "MISSING: Read Lot Number.py \u2014 reader may not be connected",
-        "MISSING: ESS Lot Setting not running \u2014 restart FAILED"
+        "MISSING: Read Lot Number.py \u2014 reader may not be connected"
       ],
       "notices": [
-        "RESTARTED: Read Lot Number.py was missing \u2014 restart initiated"
+        "RESTARTED: Read Lot Number.py was missing \u2014 restart initiated",
+        "RESTARTED: ESS Lot Setting was missing \u2014 restart initiated"
       ],
       "drive": {
-        "status": "unreachable",
+        "status": "ok",
         "drive": "T",
-        "remote": null
+        "remote": "\\\\172.18.155.223\\tester"
       },
       "splashtop": {
-        "status": "unreachable",
-        "pid": null
+        "status": "ok",
+        "pid": 7776
       },
       "lotsetting": {
-        "status": "unreachable",
-        "detail": "SSH failed",
+        "status": "ok",
+        "detail": "no overflow errors detected",
         "overflow_count": 0,
         "correction_count": 0
       }
