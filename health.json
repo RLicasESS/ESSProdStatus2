@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22 10:57:27",
+  "timestamp": "2026-12-22 11:01:29",
   "local": [
     {
       "service": "testerstatus.service",
@@ -271,15 +271,17 @@
       "ess_lot_main": 1,
       "ess_lot_worker": 1,
       "warnings": [],
-      "notices": [],
+      "notices": [
+        "RESTARTED: ESS Lot Setting was missing \u2014 restart initiated"
+      ],
       "drive": {
         "status": "ok",
         "drive": "T",
         "remote": "\\\\172.18.155.223\\tester"
       },
       "splashtop": {
-        "status": "ok",
-        "pid": 11472
+        "status": "failed",
+        "pid": null
       },
       "lotsetting": {
         "status": "ok",
